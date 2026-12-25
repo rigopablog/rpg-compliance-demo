@@ -1,0 +1,58 @@
+{
+  "runAt": "2026-12-25T16:45:26Z",
+  "status": "blocked",
+  "reason": "OPENSANCTIONS_API_KEY is not set. PEP stays off. Credits used: 0.",
+  "disclaimer": "Synthetic demo cases only. No real personal data. Not legal advice. Screening is sanctions-only. PEP is off. Nothing is frozen, filed, or sent.",
+  "engine": {
+    "provider": "OpenSanctions",
+    "endpoint": "/match/default",
+    "topics": [
+      "role.pep",
+      "role.rca"
+    ],
+    "threshold": 0.8,
+    "keySource": "OPENSANCTIONS_API_KEY",
+    "keyPresent": false,
+    "paidCredits": 0
+  },
+  "cases": [
+    {
+      "id": "CASE-STR-001",
+      "labelEn": "Structuring",
+      "pep": "not_screened"
+    },
+    {
+      "id": "CASE-MIN-002",
+      "labelEn": "Casino minimal play",
+      "pep": "not_screened"
+    },
+    {
+      "id": "CASE-FUN-003",
+      "labelEn": "Bank funnel",
+      "pep": "not_screened"
+    },
+    {
+      "id": "CASE-CASH-004",
+      "labelEn": "Explained cash close",
+      "pep": "not_screened"
+    }
+  ],
+  "queries": [],
+  "totals": {
+    "cases": 4,
+    "uniqueParties": 10,
+    "queries": 0,
+    "matchesAtThreshold": 0,
+    "paidCredits": 0,
+    "freezes": 0,
+    "filings": 0,
+    "outreach": 0
+  },
+  "limits": [
+    "Live PEP screen needs OPENSANCTIONS_API_KEY in the vault or environment.",
+    "Do not paste the key into Slack, chat, or the repository.",
+    "Queries would be name-only synthetic Demo parties.",
+    "A PEP match is not a freeze or a filing."
+  ],
+  "runHash": "086148a5ccf1326c65c247c3be1fd08d6933471895fb1d78a74b5e65d05e8bd8"
+}

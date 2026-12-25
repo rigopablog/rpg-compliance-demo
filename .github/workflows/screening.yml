@@ -13,7 +13,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Validate synthetic fixtures
-        run: python3 -m unittest tests.test_fixtures -v
+        run: python3 -m unittest tests.test_fixtures tests.test_pep -v
 
   screening:
     runs-on: ubuntu-latest

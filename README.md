@@ -24,3 +24,22 @@ python3 -m unittest tests.test_fixtures tests.test_screening_log -v
 ```
 
 Results land in `results/screening-log.json` and `results/screening-log.md`.
+
+## OpenSanctions PEP
+
+PEP is a separate step. The key comes from `OPENSANCTIONS_API_KEY` only. Never commit the key. Never paste it into Slack.
+
+```bash
+python3 scripts/screen_pep.py
+python3 -m unittest tests.test_pep -v
+```
+
+If the key is missing, the script writes a blocked log and spends 0 credits.
+
+## Internal drafts
+
+- `docs/one-pager.md` — EN/ES, internal only
+- `docs/security-packet.md` — planned controls, not a certification
+- `docs/pilot-loi-draft.md` — unsent
+- `docs/yc-application-draft.md` — unsubmitted
+- `docs/batch-verdicts.md` — skeptic verdicts for issues #1-6
