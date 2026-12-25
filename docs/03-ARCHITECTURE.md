@@ -1,0 +1,9 @@
+> Internal — Dec 25, 2026. Synthetic data only. Not for external use without Rigoberto approval. No outreach sent.
+
+# Architecture
+- Stack (frontend/backend/hosting): Demo now: Python CLI (`demo/triage.py`) + `demo/cases.json`, no frontend, no hosting. Pilot target: agent layer self-hosted in client environment/VPC; frontend/backend stack chosen per client constraints, not pre-claimed. Watchman (moov-io, Apache-2.0) via Docker on private network for sanctions screening now. Databunker (MIT) PII vault later, real-data pilot only. OpenSanctions PEP API via credits (2,000 on hand, logged per screen).
+- Folder structure: `demo/` cases + triage script; `docs/` one-pager, security packet, 01–08 filled docs. Future code folders added only when built; update this doc same change.
+- External services / APIs: Watchman (private, unauthenticated API — never public internet); OpenSanctions (PEP, credit-logged); KYC/IDV partners (e.g. Didit/SEON/Shufti — integrate, never build competing engine); LLM provider named per client before any production PII, with DPA and retention terms.
+- Env vars (names only, never values in chat/repo): `OPENSANCTIONS_API_KEY`, `WATCHMAN_BASE_URL` (private network), `LLM_PROVIDER_API_KEY` (per client, if used), `DATABASE_URL` (pilot only). Values in secure vault/environment only.
+- Environments: dev = synthetic demo local; preview = synthetic/redacted only, shareable internally; prod = client environment only after MSA/NDA/DPA, security review, named approver. No production PII in dev/preview.
+- Deployment + rollback: Self-hosted deployment per client runbook; version-pin model/rules in audit log; backups, timeouts/retries, rate limiting, idempotency scoped per deployment; rollback = redeploy prior pinned version, preserve audit logs, never delete evidence.
