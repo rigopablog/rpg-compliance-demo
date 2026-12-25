@@ -1,0 +1,102 @@
+{
+  "note": "Synthetic demo parties only. Names were generated for this queue. No real customer data.",
+  "screeningLine": 0.8,
+  "pep": false,
+  "lists": ["us_ofac", "eu_csl", "uk_csl", "un_csl"],
+  "cases": [
+    {
+      "caseId": "CASE-STR-001",
+      "label": "Structuring / Fraccionamiento",
+      "institution": "BANCO-DEMO-01",
+      "parties": [
+        {
+          "partyId": "SUBJ-STR-001",
+          "role": "subject",
+          "name": "Marisol Quintero Demo",
+          "type": "person"
+        }
+      ]
+    },
+    {
+      "caseId": "CASE-MIN-002",
+      "label": "Casino minimal play / Juego mínimo",
+      "institution": "CASINO-DEMO-02",
+      "parties": [
+        {
+          "partyId": "SUBJ-MIN-002",
+          "role": "subject",
+          "name": "Teodoro Valles Demo",
+          "type": "person"
+        }
+      ]
+    },
+    {
+      "caseId": "CASE-FUN-003",
+      "label": "Bank funnel / Cuenta embudo",
+      "institution": "BANCO-DEMO-01",
+      "parties": [
+        {
+          "partyId": "SUBJ-FUN-003",
+          "role": "subject",
+          "name": "Ines Calderon Demo",
+          "type": "person"
+        },
+        {
+          "partyId": "DEP-FUN-A",
+          "role": "depositor",
+          "name": "Nilo Berroa Demo",
+          "type": "person"
+        },
+        {
+          "partyId": "DEP-FUN-B",
+          "role": "depositor",
+          "name": "Paloma Rivas Demo",
+          "type": "person"
+        },
+        {
+          "partyId": "DEP-FUN-C",
+          "role": "depositor",
+          "name": "Efrain Soto Demo",
+          "type": "person"
+        },
+        {
+          "partyId": "DEP-FUN-D",
+          "role": "depositor",
+          "name": "Cielo Mena Demo",
+          "type": "person"
+        },
+        {
+          "partyId": "CPTY-FUN-77",
+          "role": "counterparty",
+          "name": "Norteclaro Trading Demo",
+          "type": "business"
+        },
+        {
+          "partyId": "CPTY-FUN-77",
+          "role": "counterparty",
+          "name": "Norteclaro Trading Demo",
+          "type": "organization"
+        }
+      ]
+    },
+    {
+      "caseId": "CASE-CASH-004",
+      "label": "Explained cash close / Cierre explicado",
+      "institution": "BANCO-DEMO-01",
+      "parties": [
+        {
+          "partyId": "SUBJ-CASH-004",
+          "role": "subject",
+          "name": "Rafael Pineda Demo",
+          "type": "person"
+        },
+        {
+          "partyId": "BUY-DEMO-08",
+          "role": "buyer",
+          "name": "Lucia Herrera Demo",
+          "type": "person"
+        }
+      ]
+    }
+  ]
+}
