@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Synthetic alert triage</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%231f4d3a'/></svg>" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div>
+        <p class="kicker">INTERNAL SYNTHETIC DEMO</p>
+        <h1>Alert triage / Triage de alertas</h1>
+        <p class="lede">The system drafts. A person decides. Nothing is filed. / El sistema redacta. Una persona decide. Nada se envia.</p>
+      </div>
+      <div class="status" id="health">Checking screening engine…</div>
+    </header>
+
+    <main>
+      <section class="queue-panel">
+        <h2>Queue / Cola</h2>
+        <div id="queue" class="queue"></div>
+      </section>
+
+      <section class="detail" id="detail">
+        <p class="empty">Open a synthetic case.</p>
+      </section>
+    </main>
+
+    <footer>
+      <p>No real names. No submit button. PEP stays off until an OpenSanctions key is present in the environment.</p>
+    </footer>
+    <script src="/app.js"></script>
+  </body>
+</html>

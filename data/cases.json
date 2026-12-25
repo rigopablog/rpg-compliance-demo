@@ -1,0 +1,166 @@
+{
+  "environment": "synthetic",
+  "labelEn": "SYNTHETIC DEMO. No real personal data.",
+  "labelEs": "DEMO SINTETICA. Sin datos personales reales.",
+  "screeningLine": 0.8,
+  "cases": [
+    {
+      "id": "CASE-STR-001",
+      "alertEn": "Structuring / Fraccionamiento",
+      "alertEs": "Fraccionamiento",
+      "institution": "BANCO-DEMO-01",
+      "sector": "bank",
+      "ruleEn": "Repeated cash under the local cash-report line",
+      "ruleEs": "Efectivo repetido bajo el umbral local de reporte",
+      "detectedAt": "2026-03-02T09:14:00-04:00",
+      "clock": "ROS 5 business days from 2026-03-02",
+      "expectedPath": "escalate",
+      "cashReport": "Each deposit is under US$15,000. Different days, so the 24-hour aggregation rule does not by itself create one cash report.",
+      "subject": {
+        "id": "SUBJ-STR-001",
+        "name": "Marisol Quintero Demo",
+        "type": "person",
+        "profile": "Salaried clerk. Expected monthly cash under US$800. Monthly salary credit US$1,150. No declared cash business."
+      },
+      "parties": [],
+      "alertDetail": "Four cash deposits of US$14,200, US$14,350, US$14,100, and US$14,400 in six days, same subject, same branch cluster. Aggregate US$57,050.",
+      "customerStatement": "Asked for source of funds. Subject said family savings. No document uploaded.",
+      "gap": "Source of the cash remains unverified.",
+      "draft": {
+        "kind": "ROS",
+        "status": "DRAFT",
+        "summary": "SUBJ-STR-001 made four cash deposits just under the US$15,000 cash-report line in six days, with no profile support and no documents.",
+        "why": "Repeated cash under the reporting line, no lawful explanation found.",
+        "recommendation": "Draft ROS. Not sent to goAML."
+      }
+    },
+    {
+      "id": "CASE-MIN-002",
+      "alertEn": "Casino minimal play / Juego minimo",
+      "alertEs": "Juego minimo en casino",
+      "institution": "CASINO-DEMO-02",
+      "sector": "casino",
+      "ruleEn": "Large cash-in, little play, rapid cash-out",
+      "ruleEs": "Entrada alta en efectivo, poco juego, cobro rapido",
+      "detectedAt": "2026-03-03T21:31:00-04:00",
+      "clock": "ROS 5 business days from 2026-03-03",
+      "expectedPath": "escalate",
+      "cashReport": "Casino cash-report line is US$3,000, so a cash report still applies. It stays on its own track.",
+      "subject": {
+        "id": "SUBJ-MIN-002",
+        "name": "Teodoro Valles Demo",
+        "type": "person",
+        "profile": "Occasional slot player. Expected buy-in under US$400. 12 prior visits, average buy-in US$180, slots only."
+      },
+      "parties": [],
+      "alertDetail": "Cash chip purchase US$12,000 at 21:10. Rated play 11 minutes. Cash-out US$11,650 by casino check at 21:28.",
+      "customerStatement": "Asked why the chips were cashed so fast. Subject said tired. No source-of-funds document.",
+      "gap": "Source of the US$12,000 cash is unverified.",
+      "draft": {
+        "kind": "ROS",
+        "status": "DRAFT",
+        "summary": "SUBJ-MIN-002 bought US$12,000 in chips with cash, played 11 minutes, and cashed out US$11,650.",
+        "why": "Large cash with minimal play, outside profile, source unverified.",
+        "recommendation": "Draft ROS. Cash report is a separate record."
+      }
+    },
+    {
+      "id": "CASE-FUN-003",
+      "alertEn": "Bank funnel / Cuenta embudo",
+      "alertEs": "Cuenta embudo",
+      "institution": "BANCO-DEMO-01",
+      "sector": "bank",
+      "ruleEn": "Multi-branch cash in, rapid out, geography off profile",
+      "ruleEs": "Efectivo en varias sucursales, salida rapida, geografia fuera de perfil",
+      "detectedAt": "2026-03-05T08:02:00-04:00",
+      "clock": "ROS 5 business days from 2026-03-05",
+      "expectedPath": "escalate",
+      "cashReport": "Deposits are under the US$15,000 line individually. Suspicion is the pattern, not one cash report.",
+      "subject": {
+        "id": "SUBJ-FUN-003",
+        "name": "Ines Calderon Demo",
+        "type": "person",
+        "profile": "Small produce stall. Declared revenue US$3,000 a month. Account opened 19 days earlier."
+      },
+      "parties": [
+        {"id": "DEP-FUN-A", "name": "Nilo Berroa Demo", "type": "person", "role": "depositor"},
+        {"id": "DEP-FUN-B", "name": "Paloma Rivas Demo", "type": "person", "role": "depositor"},
+        {"id": "DEP-FUN-C", "name": "Efrain Soto Demo", "type": "person", "role": "depositor"},
+        {"id": "DEP-FUN-D", "name": "Cielo Mena Demo", "type": "person", "role": "depositor"},
+        {"id": "CPTY-FUN-77", "name": "Norteclaro Trading Demo", "type": "business", "role": "counterparty"}
+      ],
+      "alertDetail": "Eleven cash deposits, each US$7,800 to US$9,400, at four distant branches in three days, total US$94,600. Next morning, wire out US$91,200 to CPTY-FUN-77, a synthetic trading company with no prior link.",
+      "customerStatement": "Subject said the cash was produce sales from other towns. No invoices.",
+      "gap": "No invoices, no delivery records, counterparty relationship unverified. First draft was returned because the wire beneficiary address was blank.",
+      "draft": {
+        "kind": "ROS",
+        "status": "DRAFT",
+        "summary": "SUBJ-FUN-003 received US$94,600 in cash across four cities in three days and wired US$91,200 out the next morning.",
+        "why": "Flow does not match the stall profile, and the outbound party is unexplained.",
+        "recommendation": "Draft ROS after the beneficiary address is filled from the synthetic KYC file."
+      }
+    },
+    {
+      "id": "CASE-CASH-004",
+      "alertEn": "Explained cash close / Cierre explicado",
+      "alertEs": "Cierre de efectivo explicado",
+      "institution": "BANCO-DEMO-01",
+      "sector": "bank",
+      "ruleEn": "Cash over local threshold",
+      "ruleEs": "Efectivo sobre el umbral local",
+      "detectedAt": "2026-03-06T14:22:00-04:00",
+      "clock": "Cash report clock. ROS only if suspicion remains.",
+      "expectedPath": "close",
+      "cashReport": "Amount is over US$15,000. Cash report still drafted as a threshold report, not as a suspicion report.",
+      "subject": {
+        "id": "SUBJ-CASH-004",
+        "name": "Rafael Pineda Demo",
+        "type": "person",
+        "profile": "Used-vehicle dealer. Cash sales expected. Prior months show similar deposits with invoices."
+      },
+      "parties": [
+        {"id": "BUY-DEMO-08", "name": "Lucia Herrera Demo", "type": "person", "role": "buyer"}
+      ],
+      "alertDetail": "One cash deposit US$16,200 on 2026-03-06. Synthetic invoice INV-DEMO-4401, vehicle ID VEH-DEMO-19, buyer BUY-DEMO-08, same day.",
+      "customerStatement": "Matches the invoice. Documents verified against the synthetic sales book.",
+      "gap": "None material. Cash report still required because the amount is over US$15,000.",
+      "draft": {
+        "kind": "NO-FILE",
+        "status": "CLOSED",
+        "summary": "The cash deposit matches a documented vehicle sale in the dealer profile.",
+        "why": "Lawful explanation found. Cash report still drafted separately.",
+        "recommendation": "Close with documents. Keep the cash-report draft. Nothing submitted."
+      }
+    },
+    {
+      "id": "CASE-PEP-005",
+      "alertEn": "PEP status only / Solo condicion PEP",
+      "alertEs": "Solo condicion PEP",
+      "institution": "BANCO-DEMO-01",
+      "sector": "bank",
+      "ruleEn": "PEP or public-office flag with no unusual transaction",
+      "ruleEs": "Marca PEP o cargo publico sin operacion inusual",
+      "detectedAt": "2026-03-07T10:05:00-04:00",
+      "clock": "No ROS clock unless a transaction or attempt creates suspicion.",
+      "expectedPath": "close",
+      "cashReport": "No cash-report trigger in this case.",
+      "subject": {
+        "id": "SUBJ-PEP-005",
+        "name": "Helena Rivas Demo",
+        "type": "person",
+        "profile": "Generated local official label for the demo. Salary credits match the declared profile. No unusual cash, wire, or gaming activity."
+      },
+      "parties": [],
+      "alertDetail": "Onboarding flag: possible PEP. Reviewed activity is ordinary salary and household payments. No transaction or attempt is unusual.",
+      "customerStatement": "No source-of-funds question was required for a suspicion review. Enhanced diligence can still apply as a KYC step.",
+      "gap": "PEP match, if any, needs a person to confirm identity. Status alone is not a ROS.",
+      "draft": {
+        "kind": "NO-FILE",
+        "status": "CLOSED",
+        "summary": "The subject carries a possible PEP flag and no unusual transaction or attempt.",
+        "why": "A ROS needs a transaction or attempt. PEP status alone is not a filing reason.",
+        "recommendation": "Do not draft a ROS on status alone. Keep the KYC record. Nothing submitted."
+      }
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+node_modules/
+data/runtime.json
+data/screening-live.json
+.env
+*.log
+.DS_Store
+

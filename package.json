@@ -1,0 +1,12 @@
+{
+  "name": "alert-triage",
+  "private": true,
+  "description": "Synthetic AML alert triage demo. Drafts only. A person decides. Nothing is filed.",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
