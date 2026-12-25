@@ -1,0 +1,177 @@
+{
+  "disclaimer": "Synthetic demo cases only. No real personal data. Not legal advice. Screening is sanctions-only. PEP is off. Nothing is frozen, filed, or sent.",
+  "screening": {
+    "engine": "moov/watchman:v1.7.1-slim",
+    "bind": "127.0.0.1:8084",
+    "lists": ["us_ofac", "eu_csl", "uk_csl", "un_csl"],
+    "pep": false,
+    "minMatch": 0.8,
+    "queryFields": ["type", "name"]
+  },
+  "control": {
+    "id": "CONTROL-OFAC-48603",
+    "note": "Watchman docs health check. Not a demo customer.",
+    "type": "person",
+    "name": "Dmitry Khoroshev",
+    "gov_passport": "RU:2018278055",
+    "expectedSourceList": "us_ofac",
+    "expectedSourceID": "48603",
+    "expectedMatch": 1.0
+  },
+  "cases": [
+    {
+      "id": "CASE-STR-001",
+      "labelEn": "Structuring",
+      "labelEs": "Fraccionamiento",
+      "institution": "BANCO-DEMO-01",
+      "expectedPath": "escalate",
+      "alert": {
+        "rule": "repeated cash under the local cash-report line",
+        "detectedAt": "2026-03-02T09:14:00-04:00",
+        "summary": "Four cash deposits of US$14,200, US$14,350, US$14,100, and US$14,400 in six days. Aggregate US$57,050."
+      },
+      "parties": [
+        {
+          "id": "SUBJ-STR-001",
+          "role": "subject",
+          "type": "person",
+          "name": "Marisol Quintero Demo"
+        }
+      ],
+      "dispositionFixture": {
+        "analyst": "analyst-01",
+        "officer": "officer-01",
+        "sanctions": "clear_below_line",
+        "freeze": "none",
+        "filing": "none",
+        "note": "Demo-role fixture. Score below 0.80. No sanctions hit. Draft ROS stays internal."
+      }
+    },
+    {
+      "id": "CASE-MIN-002",
+      "labelEn": "Casino minimal play",
+      "labelEs": "Juego minimo",
+      "institution": "CASINO-DEMO-02",
+      "expectedPath": "escalate",
+      "alert": {
+        "rule": "large cash-in, little play, rapid cash-out",
+        "detectedAt": "2026-03-03T21:31:00-04:00",
+        "summary": "Cash chip purchase US$12,000, rated play 11 minutes, cash-out US$11,650 by casino check."
+      },
+      "parties": [
+        {
+          "id": "SUBJ-MIN-002",
+          "role": "subject",
+          "type": "person",
+          "name": "Teodoro Valles Demo"
+        }
+      ],
+      "dispositionFixture": {
+        "analyst": "analyst-02",
+        "officer": "officer-01",
+        "sanctions": "clear_below_line",
+        "freeze": "none",
+        "filing": "none",
+        "note": "Demo-role fixture. Score below 0.80. Cash report stays on its own track."
+      }
+    },
+    {
+      "id": "CASE-FUN-003",
+      "labelEn": "Bank funnel",
+      "labelEs": "Cuenta embudo",
+      "institution": "BANCO-DEMO-01",
+      "expectedPath": "escalate",
+      "alert": {
+        "rule": "multi-branch cash in, rapid out, geography off profile",
+        "detectedAt": "2026-03-05T08:02:00-04:00",
+        "summary": "Eleven cash deposits totaling US$94,600 at four branches in three days, then wire out US$91,200."
+      },
+      "parties": [
+        {
+          "id": "SUBJ-FUN-003",
+          "role": "subject",
+          "type": "person",
+          "name": "Ines Calderon Demo"
+        },
+        {
+          "id": "DEP-FUN-A",
+          "role": "depositor",
+          "type": "person",
+          "name": "Nilo Berroa Demo"
+        },
+        {
+          "id": "DEP-FUN-B",
+          "role": "depositor",
+          "type": "person",
+          "name": "Paloma Rivas Demo"
+        },
+        {
+          "id": "DEP-FUN-C",
+          "role": "depositor",
+          "type": "person",
+          "name": "Efrain Soto Demo"
+        },
+        {
+          "id": "DEP-FUN-D",
+          "role": "depositor",
+          "type": "person",
+          "name": "Cielo Mena Demo"
+        },
+        {
+          "id": "CPTY-FUN-77",
+          "role": "counterparty",
+          "type": "business",
+          "name": "Norteclaro Trading Demo"
+        },
+        {
+          "id": "CPTY-FUN-77",
+          "role": "counterparty",
+          "type": "organization",
+          "name": "Norteclaro Trading Demo"
+        }
+      ],
+      "dispositionFixture": {
+        "analyst": "analyst-01",
+        "officer": "officer-01",
+        "sanctions": "clear_below_line",
+        "freeze": "none",
+        "filing": "none",
+        "note": "Demo-role fixture. Subject, depositors, and counterparty all below 0.80."
+      }
+    },
+    {
+      "id": "CASE-CASH-004",
+      "labelEn": "Explained cash close",
+      "labelEs": "Cierre explicado",
+      "institution": "BANCO-DEMO-01",
+      "expectedPath": "explained_close",
+      "alert": {
+        "rule": "cash over local threshold",
+        "detectedAt": "2026-03-06T14:22:00-04:00",
+        "summary": "One cash deposit US$16,200. Synthetic invoice matches a used-vehicle sale."
+      },
+      "parties": [
+        {
+          "id": "SUBJ-CASH-004",
+          "role": "subject",
+          "type": "person",
+          "name": "Rafael Pineda Demo"
+        },
+        {
+          "id": "BUY-DEMO-08",
+          "role": "buyer",
+          "type": "person",
+          "name": "Lucia Herrera Demo"
+        }
+      ],
+      "dispositionFixture": {
+        "analyst": "analyst-03",
+        "officer": "officer-01",
+        "sanctions": "clear_below_line",
+        "freeze": "none",
+        "filing": "none",
+        "note": "Demo-role fixture. Scores below 0.80. Cash report stays separate from the explained close."
+      }
+    }
+  ]
+}
