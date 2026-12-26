@@ -1,0 +1,51 @@
+{
+  "runAt": "2026-12-26T03:51:18Z",
+  "disclaimer": "Public labeled datasets. Scores are demo rules, not a production model. Human decides.",
+  "clientPilot": "Later scoring of client transactions stays inside client walls. This run used public files only.",
+  "paysim": {
+    "source": "PaySim via Hugging Face mirror of Kaggle ealaxi/paysim1",
+    "citation": "Lopez-Rojas, Elmir, Axelsson. PaySim. EMSS 2016.",
+    "license": "CC BY-SA 4.0",
+    "ruleVersion": "paysim-rules-v1-no-balance-leak",
+    "flagAt": 50.0,
+    "balanceColumnsUsed": false,
+    "metrics": {
+      "rows": 6362620,
+      "fraud": 8213,
+      "nonFraud": 6354407,
+      "predictedFraud": 641809,
+      "predictedNonFraud": 5720811,
+      "tp": 5276,
+      "fp": 636533,
+      "fn": 2937,
+      "tn": 5717874,
+      "precision": 0.008221,
+      "recall": 0.642396
+    },
+    "meanScoreFraud": 60.972,
+    "meanScoreNonFraud": 24.212
+  },
+  "ieeeCis": {
+    "source": "IEEE-CIS Fraud Detection via OpenML dataset 46637",
+    "citation": "IEEE-CIS / Vesta. Kaggle IEEE-CIS Fraud Detection, 2019.",
+    "ruleVersion": "ieee-cis-rules-v1",
+    "flagAt": 40.0,
+    "metrics": {
+      "rows": 590540,
+      "fraud": 20663,
+      "nonFraud": 569877,
+      "predictedFraud": 43426,
+      "predictedNonFraud": 547114,
+      "tp": 6851,
+      "fp": 36575,
+      "fn": 13812,
+      "tn": 533302,
+      "precision": 0.157763,
+      "recall": 0.331559
+    },
+    "meanScoreFraud": 28.749,
+    "meanScoreNonFraud": 14.831
+  },
+  "reviewQueueRows": 29476,
+  "reviewQueuePath": "data/review-queue.csv"
+}

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+data/raw/
+data/*.parquet
+data/*.pq
+data/*.csv
+!data/review-queue.csv
+results/*.log
+results/audit-log.jsonl
+.DS_Store
