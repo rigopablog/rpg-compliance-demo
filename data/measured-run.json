@@ -1,0 +1,317 @@
+{
+  "measuredAt": "2026-12-25T16:28:10.290Z",
+  "note": "Recorded private Watchman run. PEP off. Not a live sanctions program.",
+  "engine": "v1.7.1",
+  "lists": {
+    "eu_csl": 8009,
+    "uk_csl": 6478,
+    "un_csl": 1008,
+    "us_ofac": 19635
+  },
+  "listHashes": {
+    "eu_csl": "cfe604b9f657756672a38daad9cdcb70ab7e57482eaef5e723faf481ee7de5a7",
+    "uk_csl": "35b215bff9583954cb0b6b3eaef0b85f2f43052e85a04691916d1e3ce6a05d7c",
+    "un_csl": "f68fb388b25c99af9be8e74a74c0bc799d6cb372d6f88b1c62878f662ae6105f",
+    "us_ofac": "3d229cc2dfdc5e90e554b9937ead0b11d826a26b3bddaa906d4d0c69cb384f58"
+  },
+  "pepMode": "off",
+  "pepCreditsUsed": 0,
+  "screening": {
+    "CASE-STR-001": {
+      "caseId": "CASE-STR-001",
+      "queriedAt": "2026-12-25T16:28:10.207Z",
+      "engine": "Watchman v1.7.1",
+      "lists": {
+        "eu_csl": 8009,
+        "uk_csl": 6478,
+        "un_csl": 1008,
+        "us_ofac": 19635
+      },
+      "listHashes": {
+        "eu_csl": "cfe604b9f657756672a38daad9cdcb70ab7e57482eaef5e723faf481ee7de5a7",
+        "uk_csl": "35b215bff9583954cb0b6b3eaef0b85f2f43052e85a04691916d1e3ce6a05d7c",
+        "un_csl": "f68fb388b25c99af9be8e74a74c0bc799d6cb372d6f88b1c62878f662ae6105f",
+        "us_ofac": "3d229cc2dfdc5e90e554b9937ead0b11d826a26b3bddaa906d4d0c69cb384f58"
+      },
+      "screeningLine": 0.8,
+      "sanctions": [
+        {
+          "partyId": "SUBJ-STR-001",
+          "queryName": "Marisol Quintero Demo",
+          "type": "person",
+          "topScore": 0.398,
+          "nearestName": "Miguel Angel CARO QUINTERO",
+          "sourceList": "us_ofac",
+          "sourceId": "6858",
+          "hitsAtLine": 0
+        }
+      ],
+      "pep": [
+        {
+          "partyId": "SUBJ-STR-001",
+          "status": "off",
+          "reason": "OPENSANCTIONS_API_KEY is not set. PEP stayed off. Credits used: 0.",
+          "creditsUsed": 0
+        }
+      ],
+      "pepMode": "off",
+      "creditsUsed": 0
+    },
+    "CASE-MIN-002": {
+      "caseId": "CASE-MIN-002",
+      "queriedAt": "2026-12-25T16:28:10.211Z",
+      "engine": "Watchman v1.7.1",
+      "lists": {
+        "eu_csl": 8009,
+        "uk_csl": 6478,
+        "un_csl": 1008,
+        "us_ofac": 19635
+      },
+      "listHashes": {
+        "eu_csl": "cfe604b9f657756672a38daad9cdcb70ab7e57482eaef5e723faf481ee7de5a7",
+        "uk_csl": "35b215bff9583954cb0b6b3eaef0b85f2f43052e85a04691916d1e3ce6a05d7c",
+        "un_csl": "f68fb388b25c99af9be8e74a74c0bc799d6cb372d6f88b1c62878f662ae6105f",
+        "us_ofac": "3d229cc2dfdc5e90e554b9937ead0b11d826a26b3bddaa906d4d0c69cb384f58"
+      },
+      "screeningLine": 0.8,
+      "sanctions": [
+        {
+          "partyId": "SUBJ-MIN-002",
+          "queryName": "Teodoro Valles Demo",
+          "type": "person",
+          "topScore": 0.309,
+          "nearestName": "Mangue Teodoro Nguema Obiang",
+          "sourceList": "uk_csl",
+          "sourceId": "GAC0024",
+          "hitsAtLine": 0
+        }
+      ],
+      "pep": [
+        {
+          "partyId": "SUBJ-MIN-002",
+          "status": "off",
+          "reason": "OPENSANCTIONS_API_KEY is not set. PEP stayed off. Credits used: 0.",
+          "creditsUsed": 0
+        }
+      ],
+      "pepMode": "off",
+      "creditsUsed": 0
+    },
+    "CASE-FUN-003": {
+      "caseId": "CASE-FUN-003",
+      "queriedAt": "2026-12-25T16:28:10.213Z",
+      "engine": "Watchman v1.7.1",
+      "lists": {
+        "eu_csl": 8009,
+        "uk_csl": 6478,
+        "un_csl": 1008,
+        "us_ofac": 19635
+      },
+      "listHashes": {
+        "eu_csl": "cfe604b9f657756672a38daad9cdcb70ab7e57482eaef5e723faf481ee7de5a7",
+        "uk_csl": "35b215bff9583954cb0b6b3eaef0b85f2f43052e85a04691916d1e3ce6a05d7c",
+        "un_csl": "f68fb388b25c99af9be8e74a74c0bc799d6cb372d6f88b1c62878f662ae6105f",
+        "us_ofac": "3d229cc2dfdc5e90e554b9937ead0b11d826a26b3bddaa906d4d0c69cb384f58"
+      },
+      "screeningLine": 0.8,
+      "sanctions": [
+        {
+          "partyId": "SUBJ-FUN-003",
+          "queryName": "Ines Calderon Demo",
+          "type": "person",
+          "topScore": 0.35,
+          "nearestName": "Ines CORONEL BARRERAS",
+          "sourceList": "us_ofac",
+          "sourceId": "15501",
+          "hitsAtLine": 0
+        },
+        {
+          "partyId": "DEP-FUN-A",
+          "queryName": "Nilo Berroa Demo",
+          "type": "person",
+          "topScore": 0.384,
+          "nearestName": "Marco Francis COFFEN",
+          "sourceList": "us_ofac",
+          "sourceId": "58805",
+          "hitsAtLine": 0
+        },
+        {
+          "partyId": "DEP-FUN-B",
+          "queryName": "Paloma Rivas Demo",
+          "type": "person",
+          "topScore": 0.383,
+          "nearestName": "Rosa Adelina BARAHONA CASTRO",
+          "sourceList": "us_ofac",
+          "sourceId": "34111",
+          "hitsAtLine": 0
+        },
+        {
+          "partyId": "DEP-FUN-C",
+          "queryName": "Efrain Soto Demo",
+          "type": "person",
+          "topScore": 0.373,
+          "nearestName": "Julio Efrain RINCON GODOY",
+          "sourceList": "us_ofac",
+          "sourceId": "36159",
+          "hitsAtLine": 0
+        },
+        {
+          "partyId": "DEP-FUN-D",
+          "queryName": "Cielo Mena Demo",
+          "type": "person",
+          "topScore": 0.247,
+          "nearestName": "NA MENA ESTEVAO",
+          "sourceList": "uk_csl",
+          "sourceId": "GUB0024",
+          "hitsAtLine": 0
+        },
+        {
+          "partyId": "CPTY-FUN-77",
+          "queryName": "Norteclaro Trading Demo",
+          "type": "business",
+          "topScore": 0.461,
+          "nearestName": "NORTHSTAR TRADING CORPORATION",
+          "sourceList": "us_ofac",
+          "sourceId": "16837",
+          "hitsAtLine": 0
+        }
+      ],
+      "pep": [
+        {
+          "partyId": "SUBJ-FUN-003",
+          "status": "off",
+          "reason": "OPENSANCTIONS_API_KEY is not set. PEP stayed off. Credits used: 0.",
+          "creditsUsed": 0
+        },
+        {
+          "partyId": "DEP-FUN-A",
+          "status": "off",
+          "reason": "OPENSANCTIONS_API_KEY is not set. PEP stayed off. Credits used: 0.",
+          "creditsUsed": 0
+        },
+        {
+          "partyId": "DEP-FUN-B",
+          "status": "off",
+          "reason": "OPENSANCTIONS_API_KEY is not set. PEP stayed off. Credits used: 0.",
+          "creditsUsed": 0
+        },
+        {
+          "partyId": "DEP-FUN-C",
+          "status": "off",
+          "reason": "OPENSANCTIONS_API_KEY is not set. PEP stayed off. Credits used: 0.",
+          "creditsUsed": 0
+        },
+        {
+          "partyId": "DEP-FUN-D",
+          "status": "off",
+          "reason": "OPENSANCTIONS_API_KEY is not set. PEP stayed off. Credits used: 0.",
+          "creditsUsed": 0
+        },
+        {
+          "partyId": "CPTY-FUN-77",
+          "status": "off",
+          "reason": "OPENSANCTIONS_API_KEY is not set. PEP stayed off. Credits used: 0.",
+          "creditsUsed": 0
+        }
+      ],
+      "pepMode": "off",
+      "creditsUsed": 0
+    },
+    "CASE-CASH-004": {
+      "caseId": "CASE-CASH-004",
+      "queriedAt": "2026-12-25T16:28:10.286Z",
+      "engine": "Watchman v1.7.1",
+      "lists": {
+        "eu_csl": 8009,
+        "uk_csl": 6478,
+        "un_csl": 1008,
+        "us_ofac": 19635
+      },
+      "listHashes": {
+        "eu_csl": "cfe604b9f657756672a38daad9cdcb70ab7e57482eaef5e723faf481ee7de5a7",
+        "uk_csl": "35b215bff9583954cb0b6b3eaef0b85f2f43052e85a04691916d1e3ce6a05d7c",
+        "un_csl": "f68fb388b25c99af9be8e74a74c0bc799d6cb372d6f88b1c62878f662ae6105f",
+        "us_ofac": "3d229cc2dfdc5e90e554b9937ead0b11d826a26b3bddaa906d4d0c69cb384f58"
+      },
+      "screeningLine": 0.8,
+      "sanctions": [
+        {
+          "partyId": "SUBJ-CASH-004",
+          "queryName": "Rafael Pineda Demo",
+          "type": "person",
+          "topScore": 0.526,
+          "nearestName": "Rafael ALVAREZ PINEDA",
+          "sourceList": "us_ofac",
+          "sourceId": "16457",
+          "hitsAtLine": 0
+        },
+        {
+          "partyId": "BUY-DEMO-08",
+          "queryName": "Lucia Herrera Demo",
+          "type": "person",
+          "topScore": 0.414,
+          "nearestName": "York Louis CELESTINO HERRERA",
+          "sourceList": "us_ofac",
+          "sourceId": "57036",
+          "hitsAtLine": 0
+        }
+      ],
+      "pep": [
+        {
+          "partyId": "SUBJ-CASH-004",
+          "status": "off",
+          "reason": "OPENSANCTIONS_API_KEY is not set. PEP stayed off. Credits used: 0.",
+          "creditsUsed": 0
+        },
+        {
+          "partyId": "BUY-DEMO-08",
+          "status": "off",
+          "reason": "OPENSANCTIONS_API_KEY is not set. PEP stayed off. Credits used: 0.",
+          "creditsUsed": 0
+        }
+      ],
+      "pepMode": "off",
+      "creditsUsed": 0
+    },
+    "CASE-PEP-005": {
+      "caseId": "CASE-PEP-005",
+      "queriedAt": "2026-12-25T16:28:10.289Z",
+      "engine": "Watchman v1.7.1",
+      "lists": {
+        "eu_csl": 8009,
+        "uk_csl": 6478,
+        "un_csl": 1008,
+        "us_ofac": 19635
+      },
+      "listHashes": {
+        "eu_csl": "cfe604b9f657756672a38daad9cdcb70ab7e57482eaef5e723faf481ee7de5a7",
+        "uk_csl": "35b215bff9583954cb0b6b3eaef0b85f2f43052e85a04691916d1e3ce6a05d7c",
+        "un_csl": "f68fb388b25c99af9be8e74a74c0bc799d6cb372d6f88b1c62878f662ae6105f",
+        "us_ofac": "3d229cc2dfdc5e90e554b9937ead0b11d826a26b3bddaa906d4d0c69cb384f58"
+      },
+      "screeningLine": 0.8,
+      "sanctions": [
+        {
+          "partyId": "SUBJ-PEP-005",
+          "queryName": "Helena Rivas Demo",
+          "type": "person",
+          "topScore": 0.307,
+          "nearestName": "Elena Mikhaylovna AFANASYEVA",
+          "sourceList": "us_ofac",
+          "sourceId": "50581",
+          "hitsAtLine": 0
+        }
+      ],
+      "pep": [
+        {
+          "partyId": "SUBJ-PEP-005",
+          "status": "off",
+          "reason": "OPENSANCTIONS_API_KEY is not set. PEP stayed off. Credits used: 0.",
+          "creditsUsed": 0
+        }
+      ],
+      "pepMode": "off",
+      "creditsUsed": 0
+    }
+  }
+}
