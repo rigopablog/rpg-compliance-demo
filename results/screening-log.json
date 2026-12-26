@@ -1,0 +1,284 @@
+{
+  "runAt": "2026-12-25T16:31:37Z",
+  "disclaimer": "Synthetic demo cases only. No real personal data. Not legal advice. Screening is sanctions-only. PEP is off. Nothing is frozen, filed, or sent.",
+  "engine": {
+    "image": "moov/watchman:v1.7.1-slim",
+    "version": "v1.7.1",
+    "bind": "127.0.0.1:8084",
+    "minMatch": 0.8,
+    "pep": false,
+    "paidCredits": 0,
+    "listRefreshStartedAt": "2026-12-25T16:31:22.600452123Z",
+    "listRefreshEndedAt": "2026-12-25T16:31:29.470604023Z"
+  },
+  "lists": {
+    "counts": {
+      "eu_csl": 8009,
+      "uk_csl": 6478,
+      "un_csl": 1008,
+      "us_ofac": 19635
+    },
+    "hashes": {
+      "eu_csl": "cfe604b9f657756672a38daad9cdcb70ab7e57482eaef5e723faf481ee7de5a7",
+      "uk_csl": "35b215bff9583954cb0b6b3eaef0b85f2f43052e85a04691916d1e3ce6a05d7c",
+      "un_csl": "f68fb388b25c99af9be8e74a74c0bc799d6cb372d6f88b1c62878f662ae6105f",
+      "us_ofac": "3d229cc2dfdc5e90e554b9937ead0b11d826a26b3bddaa906d4d0c69cb384f58"
+    }
+  },
+  "control": {
+    "id": "CONTROL-OFAC-48603",
+    "query": {
+      "type": "person",
+      "name": "Dmitry Khoroshev",
+      "gov_passport": "RU:2018278055"
+    },
+    "matchedName": "Dmitry Yuryevich KHOROSHEV",
+    "match": 1,
+    "sourceList": "us_ofac",
+    "sourceID": "48603"
+  },
+  "cases": [
+    {
+      "id": "CASE-STR-001",
+      "labelEn": "Structuring",
+      "expectedPath": "escalate",
+      "queries": [
+        {
+          "partyId": "SUBJ-STR-001",
+          "role": "subject",
+          "queriedAt": "2026-12-25T16:31:37Z",
+          "query": {
+            "type": "person",
+            "name": "Marisol Quintero Demo"
+          },
+          "topScore": 0.398001,
+          "nearestName": "Miguel Angel CARO QUINTERO",
+          "nearestList": "us_ofac",
+          "nearestSourceID": "6858",
+          "hitsAtMinMatch": 0,
+          "minMatch": 0.8
+        }
+      ],
+      "disposition": {
+        "analyst": "analyst-01",
+        "officer": "officer-01",
+        "sanctions": "clear_below_line",
+        "freeze": "none",
+        "filing": "none",
+        "source": "demo_role_fixture",
+        "note": "Demo-role fixture. Score below 0.80. No sanctions hit. Draft ROS stays internal.",
+        "hitsAtMinMatch": 0
+      }
+    },
+    {
+      "id": "CASE-MIN-002",
+      "labelEn": "Casino minimal play",
+      "expectedPath": "escalate",
+      "queries": [
+        {
+          "partyId": "SUBJ-MIN-002",
+          "role": "subject",
+          "queriedAt": "2026-12-25T16:31:37Z",
+          "query": {
+            "type": "person",
+            "name": "Teodoro Valles Demo"
+          },
+          "topScore": 0.309377,
+          "nearestName": "Mangue Teodoro Nguema Obiang",
+          "nearestList": "uk_csl",
+          "nearestSourceID": "GAC0024",
+          "hitsAtMinMatch": 0,
+          "minMatch": 0.8
+        }
+      ],
+      "disposition": {
+        "analyst": "analyst-02",
+        "officer": "officer-01",
+        "sanctions": "clear_below_line",
+        "freeze": "none",
+        "filing": "none",
+        "source": "demo_role_fixture",
+        "note": "Demo-role fixture. Score below 0.80. Cash report stays on its own track.",
+        "hitsAtMinMatch": 0
+      }
+    },
+    {
+      "id": "CASE-FUN-003",
+      "labelEn": "Bank funnel",
+      "expectedPath": "escalate",
+      "queries": [
+        {
+          "partyId": "SUBJ-FUN-003",
+          "role": "subject",
+          "queriedAt": "2026-12-25T16:31:37Z",
+          "query": {
+            "type": "person",
+            "name": "Ines Calderon Demo"
+          },
+          "topScore": 0.349661,
+          "nearestName": "Ines CORONEL BARRERAS",
+          "nearestList": "us_ofac",
+          "nearestSourceID": "15501",
+          "hitsAtMinMatch": 0,
+          "minMatch": 0.8
+        },
+        {
+          "partyId": "DEP-FUN-A",
+          "role": "depositor",
+          "queriedAt": "2026-12-25T16:31:37Z",
+          "query": {
+            "type": "person",
+            "name": "Nilo Berroa Demo"
+          },
+          "topScore": 0.383846,
+          "nearestName": "Marco Francis COFFEN",
+          "nearestList": "us_ofac",
+          "nearestSourceID": "58805",
+          "hitsAtMinMatch": 0,
+          "minMatch": 0.8
+        },
+        {
+          "partyId": "DEP-FUN-B",
+          "role": "depositor",
+          "queriedAt": "2026-12-25T16:31:37Z",
+          "query": {
+            "type": "person",
+            "name": "Paloma Rivas Demo"
+          },
+          "topScore": 0.382511,
+          "nearestName": "Rosa Adelina BARAHONA CASTRO",
+          "nearestList": "us_ofac",
+          "nearestSourceID": "34111",
+          "hitsAtMinMatch": 0,
+          "minMatch": 0.8
+        },
+        {
+          "partyId": "DEP-FUN-C",
+          "role": "depositor",
+          "queriedAt": "2026-12-25T16:31:37Z",
+          "query": {
+            "type": "person",
+            "name": "Efrain Soto Demo"
+          },
+          "topScore": 0.373402,
+          "nearestName": "Julio Efrain RINCON GODOY",
+          "nearestList": "us_ofac",
+          "nearestSourceID": "36159",
+          "hitsAtMinMatch": 0,
+          "minMatch": 0.8
+        },
+        {
+          "partyId": "DEP-FUN-D",
+          "role": "depositor",
+          "queriedAt": "2026-12-25T16:31:37Z",
+          "query": {
+            "type": "person",
+            "name": "Cielo Mena Demo"
+          },
+          "topScore": 0.247484,
+          "nearestName": "NA MENA ESTEVAO",
+          "nearestList": "uk_csl",
+          "nearestSourceID": "GUB0024",
+          "hitsAtMinMatch": 0,
+          "minMatch": 0.8
+        },
+        {
+          "partyId": "CPTY-FUN-77",
+          "role": "counterparty",
+          "queriedAt": "2026-12-25T16:31:37Z",
+          "query": {
+            "type": "business",
+            "name": "Norteclaro Trading Demo"
+          },
+          "topScore": 0.460515,
+          "nearestName": "NORTHSTAR TRADING CORPORATION",
+          "nearestList": "us_ofac",
+          "nearestSourceID": "16837",
+          "hitsAtMinMatch": 0,
+          "minMatch": 0.8
+        },
+        {
+          "partyId": "CPTY-FUN-77",
+          "role": "counterparty",
+          "queriedAt": "2026-12-25T16:31:37Z",
+          "query": {
+            "type": "organization",
+            "name": "Norteclaro Trading Demo"
+          },
+          "topScore": 0.0,
+          "nearestName": null,
+          "nearestList": null,
+          "nearestSourceID": null,
+          "hitsAtMinMatch": 0,
+          "minMatch": 0.8
+        }
+      ],
+      "disposition": {
+        "analyst": "analyst-01",
+        "officer": "officer-01",
+        "sanctions": "clear_below_line",
+        "freeze": "none",
+        "filing": "none",
+        "source": "demo_role_fixture",
+        "note": "Demo-role fixture. Subject, depositors, and counterparty all below 0.80.",
+        "hitsAtMinMatch": 0
+      }
+    },
+    {
+      "id": "CASE-CASH-004",
+      "labelEn": "Explained cash close",
+      "expectedPath": "explained_close",
+      "queries": [
+        {
+          "partyId": "SUBJ-CASH-004",
+          "role": "subject",
+          "queriedAt": "2026-12-25T16:31:37Z",
+          "query": {
+            "type": "person",
+            "name": "Rafael Pineda Demo"
+          },
+          "topScore": 0.526191,
+          "nearestName": "Rafael ALVAREZ PINEDA",
+          "nearestList": "us_ofac",
+          "nearestSourceID": "16457",
+          "hitsAtMinMatch": 0,
+          "minMatch": 0.8
+        },
+        {
+          "partyId": "BUY-DEMO-08",
+          "role": "buyer",
+          "queriedAt": "2026-12-25T16:31:37Z",
+          "query": {
+            "type": "person",
+            "name": "Lucia Herrera Demo"
+          },
+          "topScore": 0.413525,
+          "nearestName": "York Louis CELESTINO HERRERA",
+          "nearestList": "us_ofac",
+          "nearestSourceID": "57036",
+          "hitsAtMinMatch": 0,
+          "minMatch": 0.8
+        }
+      ],
+      "disposition": {
+        "analyst": "analyst-03",
+        "officer": "officer-01",
+        "sanctions": "clear_below_line",
+        "freeze": "none",
+        "filing": "none",
+        "source": "demo_role_fixture",
+        "note": "Demo-role fixture. Scores below 0.80. Cash report stays separate from the explained close.",
+        "hitsAtMinMatch": 0
+      }
+    }
+  ],
+  "totals": {
+    "cases": 4,
+    "queries": 11,
+    "hitsAtMinMatch": 0,
+    "freezes": 0,
+    "filings": 0,
+    "outreach": 0
+  },
+  "runHash": "290a98364aea705ab2d25db1a72b7b02741f5b23be8d94a22c48b28790cd9bce"
+}

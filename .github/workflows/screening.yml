@@ -1,0 +1,34 @@
+name: watchman-screening
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  fixtures:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate synthetic fixtures
+        run: python3 -m unittest tests.test_fixtures -v
+
+  screening:
+    runs-on: ubuntu-latest
+    needs: fixtures
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run private Watchman screening
+        run: bash scripts/run.sh
+      - name: Check screening log
+        run: python3 -m unittest tests.test_screening_log -v
+      - name: Upload screening log
+        uses: actions/upload-artifact@v4
+        with:
+          name: watchman-screening-log
+          path: results/
