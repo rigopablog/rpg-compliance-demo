@@ -1,0 +1,11 @@
+services:
+  watchman:
+    image: moov/watchman:v1.7.1-slim
+    container_name: rpg-watchman
+    network_mode: bridge
+    ports:
+      - "127.0.0.1:8084:8084"
+      - "127.0.0.1:9094:9094"
+    environment:
+      INCLUDED_LISTS: us_ofac,eu_csl,uk_csl,un_csl
+    restart: unless-stopped

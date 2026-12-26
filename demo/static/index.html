@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Demo interno — decision humana</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header>
+    <p class="kicker">Demo interno · datos sinteticos y publicos · no es asesoramiento legal</p>
+    <h1>Cola de alertas</h1>
+    <p class="sub">El agente puntua y arma el expediente. El analista recomienda. El oficial decide. Nada se presenta ni se congela solo.</p>
+    <div class="meta">
+      <span id="reloj">90 s</span>
+      <span id="enlace">Watchman: comprobando</span>
+      <span>PEP: bloqueado sin clave</span>
+      <span>IDV: socio Didit/SEON, no conectado</span>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Casos sinteticos</h2>
+      <div id="casos" class="lista"></div>
+    </section>
+    <section id="detalle" hidden>
+      <h2 id="caso-titulo"></h2>
+      <p id="caso-resumen"></p>
+      <div class="grid">
+        <article>
+          <h3>Puntaje e indicadores</h3>
+          <p id="puntaje"></p>
+          <ul id="indicadores"></ul>
+        </article>
+        <article>
+          <h3>Hechos, dichos y huecos</h3>
+          <ul id="hechos"></ul>
+        </article>
+        <article>
+          <h3>Cribado</h3>
+          <p id="cribado"></p>
+        </article>
+      </div>
+      <form id="decision">
+        <label>Rol
+          <select id="rol">
+            <option value="analyst">Analista</option>
+            <option value="officer">Oficial</option>
+          </select>
+        </label>
+        <label>Accion
+          <select id="accion">
+            <option value="recomendar_escalar">Recomendar escalar</option>
+            <option value="recomendar_cerrar">Recomendar cerrar</option>
+            <option value="aprobar">Aprobar</option>
+            <option value="devolver">Devolver</option>
+          </select>
+        </label>
+        <label>Motivo
+          <input id="motivo" name="motivo" required maxlength="240" placeholder="Escriba el motivo">
+        </label>
+        <button type="submit">Registrar decision humana</button>
+        <p id="decision-estado"></p>
+      </form>
+    </section>
+    <section>
+      <h2>Transacciones publicas puntuadas</h2>
+      <p class="sub" id="metricas"></p>
+      <table>
+        <thead>
+          <tr><th>Fuente</th><th>Etiqueta</th><th>Prediccion</th><th>Puntaje</th><th>Indicadores</th></tr>
+        </thead>
+        <tbody id="cola"></tbody>
+      </table>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

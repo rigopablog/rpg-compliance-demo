@@ -1,1 +1,108 @@
-[{"id":"CASE-STR-001","type":"structuring","subject":"SYNTH-001","amounts":[9800,9700,9900],"currency":"USD"},{"id":"CASE-MIN-002","type":"casino_minimal_play","subject":"SYNTH-002","cash_in":25000,"play":200,"cash_out":24800},{"id":"CASE-FUN-003","type":"funnel","subject":"SYNTH-003","deposits":12,"wire_out":45000},{"id":"CASE-CASH-004","type":"explained_cash","subject":"SYNTH-004","cash":16200,"evidence":"synthetic vehicle invoice"}]
+[
+  {
+    "id": "CASE-STR-001",
+    "type": "structuring",
+    "labelEs": "Fraccionamiento",
+    "labelEn": "Structuring",
+    "subject": "SYNTH-001",
+    "partyName": "Marisol Quintero Demo",
+    "partyType": "person",
+    "amounts": [9800, 9700, 9900],
+    "currency": "USD",
+    "expectedPath": "escalate",
+    "facts": [
+      "Tres depositos en efectivo de US$9,800, US$9,700 y US$9,900.",
+      "Los montos quedan justo debajo de una linea de reporte en efectivo de US$10,000 usada en el demo.",
+      "No hay factura, contrato ni origen documentado en el expediente sintetico."
+    ],
+    "statements": [
+      "El cliente sintetico dice que son ventas de un negocio pequeno."
+    ],
+    "gaps": [
+      "Falta evidencia de origen de fondos.",
+      "Falta el perfil transaccional previo del sujeto SYNTH-001."
+    ],
+    "fraudScore": 86,
+    "indicators": ["fraccionamiento", "montos_bajo_umbral", "sin_origen_documentado"],
+    "draftEs": "Borrador ROS interno: depositos repetidos bajo umbral. El oficial decide. No se presenta."
+  },
+  {
+    "id": "CASE-MIN-002",
+    "type": "casino_minimal_play",
+    "labelEs": "Juego minimo",
+    "labelEn": "Casino minimal play",
+    "subject": "SYNTH-002",
+    "partyName": "Teodoro Valles Demo",
+    "partyType": "person",
+    "cash_in": 25000,
+    "play": 200,
+    "cash_out": 24800,
+    "expectedPath": "escalate",
+    "facts": [
+      "Entrada de efectivo US$25,000.",
+      "Juego registrado US$200.",
+      "Salida US$24,800."
+    ],
+    "statements": [
+      "El cliente sintetico dice que no le gusto la mesa."
+    ],
+    "gaps": [
+      "Falta el detalle de juego por mesa y tiempo.",
+      "El reporte de efectivo del casino sigue en su propia via."
+    ],
+    "fraudScore": 91,
+    "indicators": ["juego_minimo", "entrada_salida_casi_igual", "poco_juego"],
+    "draftEs": "Borrador interno: posible conversion de efectivo con juego minimo. El oficial decide."
+  },
+  {
+    "id": "CASE-FUN-003",
+    "type": "funnel",
+    "labelEs": "Cuenta embudo",
+    "labelEn": "Bank funnel",
+    "subject": "SYNTH-003",
+    "partyName": "Ines Calderon Demo",
+    "partyType": "person",
+    "deposits": 12,
+    "wire_out": 45000,
+    "expectedPath": "escalate",
+    "facts": [
+      "Doce depositos en la cuenta sintetica.",
+      "Transferencia de salida US$45,000."
+    ],
+    "statements": [
+      "El cliente sintetico dice que junto pagos de familiares."
+    ],
+    "gaps": [
+      "Faltan los nombres y vinculos de los depositantes.",
+      "Falta el proposito de la transferencia de salida."
+    ],
+    "fraudScore": 88,
+    "indicators": ["muchos_depositos", "salida_rapida", "perfil_incompleto"],
+    "draftEs": "Borrador interno: patron de cuenta embudo. El oficial decide. No se congela automatico."
+  },
+  {
+    "id": "CASE-CASH-004",
+    "type": "explained_cash",
+    "labelEs": "Cierre explicado",
+    "labelEn": "Explained cash close",
+    "subject": "SYNTH-004",
+    "partyName": "Rafael Pineda Demo",
+    "partyType": "person",
+    "cash": 16200,
+    "evidence": "synthetic vehicle invoice",
+    "expectedPath": "explained_close",
+    "facts": [
+      "Un deposito en efectivo de US$16,200.",
+      "Hay una factura sintetica de venta de vehiculo por el mismo monto."
+    ],
+    "statements": [
+      "El cliente sintetico presenta la venta del vehiculo como origen."
+    ],
+    "gaps": [
+      "El reporte de efectivo, si aplica, sigue separado del cierre explicado."
+    ],
+    "fraudScore": 34,
+    "indicators": ["efectivo_sobre_umbral", "origen_documentado"],
+    "draftEs": "Cierre explicado propuesto. El oficial decide. El reporte de efectivo no se mezcla con el ROS."
+  }
+]

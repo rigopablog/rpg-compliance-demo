@@ -5,7 +5,7 @@
 - For whom: Banks, fintechs, gaming operators, and cooperativas whose analysts clear AML/fraud alert queues; first pilots private, no-PII. Government work via subcontract/micro-pilot, not prime federal bids.
 - Problem / pain point: Analysts manually gather evidence, summarize cases, draft narratives, and log decisions. RPG does not replace the monitoring/KYC platform; it helps clear the queue with human decision-making.
 - Core flows (max 5):
-  1. Ingest synthetic/redacted alert queue (demo: `demo/cases.json`, 4 cases).
+  1. Ingest synthetic/redacted alert queue (demo: `demo/cases.json`, 4 cases) plus public labeled PaySim and IEEE-CIS transactions scored with fraud/non-fraud, score, and indicators. Client rows stay inside client walls.
   2. Triage: explain why alert fired; separate verified facts, customer statements, open gaps.
   3. Evidence pack: chronology, KYC snapshot, transaction/gaming history, prior alerts, source/destination of funds, disposition checklist.
   4. Screening record: Watchman sanctions screen now; OpenSanctions PEP via credits; log list set, query time, score, human disposition.
