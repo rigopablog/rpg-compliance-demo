@@ -1,0 +1,23 @@
+# VPS/local: Watchman API is unauthenticated - bind localhost ONLY, never public.
+# Marble runs from its own repo compose; point MARBLE_BASE_URL at private address.
+services:
+  watchman:
+    image: moov/watchman:latest
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8084:8084"
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8084/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+    networks: [compliance-private]
+networks:
+  compliance-private:
+    internal: true
+# Marble (separate checkout on VPS, 4GB RAM / 10GB disk):
+#   git clone https://github.com/checkmarble/marble && cd marble
+#   cp .env.dev.example .env.dev   # fill values on VPS only, never commit
+#   docker compose -f docker-compose-dev.yaml --env-file .env.dev up -d
+# Then set MARBLE_BASE_URL / MARBLE_API_KEY / MARBLE_SCENARIO_ID in VPS env/vault.
