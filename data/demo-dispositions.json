@@ -1,0 +1,41 @@
+{
+  "note": "Demo-scripted dispositions for the synthetic queue. These are not a live officer review. Rigoberto has not independently re-scored the rows. A score at or above 0.80 must stay pending_human_review.",
+  "cases": [
+    {
+      "caseId": "CASE-STR-001",
+      "analyst": "analyst-01",
+      "officer": "officer-01",
+      "disposition": "clear",
+      "reason": "All party scores below 0.80. No sanctions hit. No freeze. No filing.",
+      "freeze": "none",
+      "filing": "none"
+    },
+    {
+      "caseId": "CASE-MIN-002",
+      "analyst": "analyst-02",
+      "officer": "officer-01",
+      "disposition": "clear",
+      "reason": "Subject score below 0.80. No sanctions hit. No freeze. No filing. Cash report stays on its own track.",
+      "freeze": "none",
+      "filing": "none"
+    },
+    {
+      "caseId": "CASE-FUN-003",
+      "analyst": "analyst-01",
+      "officer": "officer-01",
+      "disposition": "clear",
+      "reason": "Subject, four depositors, and counterparty all below 0.80. No sanctions hit. No freeze. No filing.",
+      "freeze": "none",
+      "filing": "none"
+    },
+    {
+      "caseId": "CASE-CASH-004",
+      "analyst": "analyst-03",
+      "officer": "officer-01",
+      "disposition": "clear",
+      "reason": "Subject and buyer both below 0.80. No sanctions hit. No freeze. No filing. Cash report stays separate.",
+      "freeze": "none",
+      "filing": "none"
+    }
+  ]
+}

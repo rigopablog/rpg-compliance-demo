@@ -1,0 +1,15 @@
+services:
+  watchman:
+    image: moov/watchman:v1.7.1-slim
+    container_name: rpg-watchman
+    ports:
+      - "127.0.0.1:8084:8084"
+      - "127.0.0.1:9094:9094"
+    environment:
+      INCLUDED_LISTS: us_ofac,eu_csl,uk_csl,un_csl
+      INITIAL_DATA_DIRECTORY: /data/lists
+      DATA_REFRESH_INTERVAL: "off"
+      DOWNLOAD_TIMEOUT: 180s
+    volumes:
+      - ./data/lists:/data/lists:ro
+    restart: unless-stopped

@@ -1,0 +1,307 @@
+{
+  "title": "Private Watchman screening log",
+  "internalOnly": true,
+  "synthetic": true,
+  "pep": false,
+  "paidCreditsUsed": 0,
+  "freeze": "none",
+  "filing": "none",
+  "outreach": "none",
+  "engine": {
+    "name": "Moov Watchman",
+    "image": "moov/watchman:v1.7.1-slim",
+    "bind": "127.0.0.1:8084",
+    "version": "v1.7.1"
+  },
+  "screeningLine": 0.8,
+  "runStartedAt": "2026-12-25T16:33:35+00:00",
+  "runFinishedAt": "2026-12-25T16:33:35+00:00",
+  "listinfo": {
+    "lists": {
+      "us_ofac": 19635,
+      "eu_csl": 8009,
+      "uk_csl": 6478,
+      "un_csl": 1008
+    },
+    "listHashes": {
+      "us_ofac": "3d229cc2dfdc5e90e554b9937ead0b11d826a26b3bddaa906d4d0c69cb384f58",
+      "eu_csl": "cfe604b9f657756672a38daad9cdcb70ab7e57482eaef5e723faf481ee7de5a7",
+      "uk_csl": "35b215bff9583954cb0b6b3eaef0b85f2f43052e85a04691916d1e3ce6a05d7c",
+      "un_csl": "f68fb388b25c99af9be8e74a74c0bc799d6cb372d6f88b1c62878f662ae6105f"
+    },
+    "startedAt": "2026-12-25T16:33:22.614794949Z",
+    "endedAt": "2026-12-25T16:33:26.665975108Z",
+    "version": "v1.7.1"
+  },
+  "controlQuery": {
+    "note": "Health check from the Watchman docs. Not a demo customer.",
+    "query": {
+      "type": "person",
+      "name": "Dmitry Khoroshev",
+      "gov_passport": "RU:2018278055",
+      "minMatch": "0.80",
+      "limit": "1"
+    },
+    "queriedAt": "2026-12-25T16:33:35+00:00",
+    "name": "Dmitry Yuryevich KHOROSHEV",
+    "match": 1,
+    "sourceList": "us_ofac",
+    "sourceID": "48603"
+  },
+  "queries": [
+    {
+      "caseId": "CASE-STR-001",
+      "partyId": "SUBJ-STR-001",
+      "role": "subject",
+      "query": {
+        "type": "person",
+        "name": "Marisol Quintero Demo",
+        "fields": "name+type only; no date of birth or government ID"
+      },
+      "queriedAt": "2026-12-25T16:33:35+00:00",
+      "topScore": 0.398,
+      "nearestListedRow": "Miguel Angel CARO QUINTERO",
+      "nearestList": "us_ofac",
+      "nearestSourceId": "6858",
+      "hitsAtLine": 0,
+      "hitRows": [],
+      "needsHumanReview": false
+    },
+    {
+      "caseId": "CASE-MIN-002",
+      "partyId": "SUBJ-MIN-002",
+      "role": "subject",
+      "query": {
+        "type": "person",
+        "name": "Teodoro Valles Demo",
+        "fields": "name+type only; no date of birth or government ID"
+      },
+      "queriedAt": "2026-12-25T16:33:35+00:00",
+      "topScore": 0.309,
+      "nearestListedRow": "Mangue Teodoro Nguema Obiang",
+      "nearestList": "uk_csl",
+      "nearestSourceId": "GAC0024",
+      "hitsAtLine": 0,
+      "hitRows": [],
+      "needsHumanReview": false
+    },
+    {
+      "caseId": "CASE-FUN-003",
+      "partyId": "SUBJ-FUN-003",
+      "role": "subject",
+      "query": {
+        "type": "person",
+        "name": "Ines Calderon Demo",
+        "fields": "name+type only; no date of birth or government ID"
+      },
+      "queriedAt": "2026-12-25T16:33:35+00:00",
+      "topScore": 0.35,
+      "nearestListedRow": "Ines CORONEL BARRERAS",
+      "nearestList": "us_ofac",
+      "nearestSourceId": "15501",
+      "hitsAtLine": 0,
+      "hitRows": [],
+      "needsHumanReview": false
+    },
+    {
+      "caseId": "CASE-FUN-003",
+      "partyId": "DEP-FUN-A",
+      "role": "depositor",
+      "query": {
+        "type": "person",
+        "name": "Nilo Berroa Demo",
+        "fields": "name+type only; no date of birth or government ID"
+      },
+      "queriedAt": "2026-12-25T16:33:35+00:00",
+      "topScore": 0.384,
+      "nearestListedRow": "Marco Francis COFFEN",
+      "nearestList": "us_ofac",
+      "nearestSourceId": "58805",
+      "hitsAtLine": 0,
+      "hitRows": [],
+      "needsHumanReview": false
+    },
+    {
+      "caseId": "CASE-FUN-003",
+      "partyId": "DEP-FUN-B",
+      "role": "depositor",
+      "query": {
+        "type": "person",
+        "name": "Paloma Rivas Demo",
+        "fields": "name+type only; no date of birth or government ID"
+      },
+      "queriedAt": "2026-12-25T16:33:35+00:00",
+      "topScore": 0.383,
+      "nearestListedRow": "Rosa Adelina BARAHONA CASTRO",
+      "nearestList": "us_ofac",
+      "nearestSourceId": "34111",
+      "hitsAtLine": 0,
+      "hitRows": [],
+      "needsHumanReview": false
+    },
+    {
+      "caseId": "CASE-FUN-003",
+      "partyId": "DEP-FUN-C",
+      "role": "depositor",
+      "query": {
+        "type": "person",
+        "name": "Efrain Soto Demo",
+        "fields": "name+type only; no date of birth or government ID"
+      },
+      "queriedAt": "2026-12-25T16:33:35+00:00",
+      "topScore": 0.373,
+      "nearestListedRow": "Julio Efrain RINCON GODOY",
+      "nearestList": "us_ofac",
+      "nearestSourceId": "36159",
+      "hitsAtLine": 0,
+      "hitRows": [],
+      "needsHumanReview": false
+    },
+    {
+      "caseId": "CASE-FUN-003",
+      "partyId": "DEP-FUN-D",
+      "role": "depositor",
+      "query": {
+        "type": "person",
+        "name": "Cielo Mena Demo",
+        "fields": "name+type only; no date of birth or government ID"
+      },
+      "queriedAt": "2026-12-25T16:33:35+00:00",
+      "topScore": 0.247,
+      "nearestListedRow": "NA MENA ESTEVAO",
+      "nearestList": "uk_csl",
+      "nearestSourceId": "GUB0024",
+      "hitsAtLine": 0,
+      "hitRows": [],
+      "needsHumanReview": false
+    },
+    {
+      "caseId": "CASE-FUN-003",
+      "partyId": "CPTY-FUN-77",
+      "role": "counterparty",
+      "query": {
+        "type": "business",
+        "name": "Norteclaro Trading Demo",
+        "fields": "name+type only; no date of birth or government ID"
+      },
+      "queriedAt": "2026-12-25T16:33:35+00:00",
+      "topScore": 0.461,
+      "nearestListedRow": "NORTHSTAR TRADING CORPORATION",
+      "nearestList": "us_ofac",
+      "nearestSourceId": "16837",
+      "hitsAtLine": 0,
+      "hitRows": [],
+      "needsHumanReview": false
+    },
+    {
+      "caseId": "CASE-FUN-003",
+      "partyId": "CPTY-FUN-77",
+      "role": "counterparty",
+      "query": {
+        "type": "organization",
+        "name": "Norteclaro Trading Demo",
+        "fields": "name+type only; no date of birth or government ID"
+      },
+      "queriedAt": "2026-12-25T16:33:35+00:00",
+      "topScore": 0.0,
+      "nearestListedRow": null,
+      "nearestList": null,
+      "nearestSourceId": null,
+      "hitsAtLine": 0,
+      "hitRows": [],
+      "needsHumanReview": false
+    },
+    {
+      "caseId": "CASE-CASH-004",
+      "partyId": "SUBJ-CASH-004",
+      "role": "subject",
+      "query": {
+        "type": "person",
+        "name": "Rafael Pineda Demo",
+        "fields": "name+type only; no date of birth or government ID"
+      },
+      "queriedAt": "2026-12-25T16:33:35+00:00",
+      "topScore": 0.526,
+      "nearestListedRow": "Rafael ALVAREZ PINEDA",
+      "nearestList": "us_ofac",
+      "nearestSourceId": "16457",
+      "hitsAtLine": 0,
+      "hitRows": [],
+      "needsHumanReview": false
+    },
+    {
+      "caseId": "CASE-CASH-004",
+      "partyId": "BUY-DEMO-08",
+      "role": "buyer",
+      "query": {
+        "type": "person",
+        "name": "Lucia Herrera Demo",
+        "fields": "name+type only; no date of birth or government ID"
+      },
+      "queriedAt": "2026-12-25T16:33:35+00:00",
+      "topScore": 0.414,
+      "nearestListedRow": "York Louis CELESTINO HERRERA",
+      "nearestList": "us_ofac",
+      "nearestSourceId": "57036",
+      "hitsAtLine": 0,
+      "hitRows": [],
+      "needsHumanReview": false
+    }
+  ],
+  "dispositions": [
+    {
+      "caseId": "CASE-STR-001",
+      "disposition": "clear",
+      "reason": "All party scores below 0.80. No sanctions hit. No freeze. No filing.",
+      "analyst": "analyst-01",
+      "officer": "officer-01",
+      "freeze": "none",
+      "filing": "none",
+      "scripted": true
+    },
+    {
+      "caseId": "CASE-MIN-002",
+      "disposition": "clear",
+      "reason": "Subject score below 0.80. No sanctions hit. No freeze. No filing. Cash report stays on its own track.",
+      "analyst": "analyst-02",
+      "officer": "officer-01",
+      "freeze": "none",
+      "filing": "none",
+      "scripted": true
+    },
+    {
+      "caseId": "CASE-FUN-003",
+      "disposition": "clear",
+      "reason": "Subject, four depositors, and counterparty all below 0.80. No sanctions hit. No freeze. No filing.",
+      "analyst": "analyst-01",
+      "officer": "officer-01",
+      "freeze": "none",
+      "filing": "none",
+      "scripted": true
+    },
+    {
+      "caseId": "CASE-CASH-004",
+      "disposition": "clear",
+      "reason": "Subject and buyer both below 0.80. No sanctions hit. No freeze. No filing. Cash report stays separate.",
+      "analyst": "analyst-03",
+      "officer": "officer-01",
+      "freeze": "none",
+      "filing": "none",
+      "scripted": true
+    }
+  ],
+  "summary": {
+    "cases": 4,
+    "queries": 11,
+    "hitsAtLine": 0,
+    "pendingHumanReview": 0,
+    "cleared": 4
+  },
+  "limits": [
+    "Name-only queries. No synthetic date of birth or government ID was sent.",
+    "0.80 can miss a true match.",
+    "PEP screening is still uncovered.",
+    "Dispositions in this log are demo-scripted unless a hit forced pending_human_review."
+  ],
+  "runHash": "07acce130fcee39e3bd3e893068026ae1ded280b4f86f90efd5403482fe798f1"
+}
